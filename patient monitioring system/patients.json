@@ -1,0 +1,243 @@
+{
+    "naveen": {
+        "name": "Dr. Naveen",
+        "age": 20,
+        "specialization": "General Medicine",
+        "patients": {
+            "nikhil": {
+                "age": 20,
+                "caregiverMonitoring": {
+                    "2024-09-12": "Patient experienced mild wheezing after outdoor activity. Used rescue inhaler effectively.",
+                    "2024-10-25": "Breathing improved with regular use of controller medication. Avoiding known triggers.",
+                    "2024-11-30": "No asthma attacks this month. Patient maintaining good inhaler technique.",
+                    "2024-12-28": "Minor breathing difficulty during cold weather. Advised on proper layering when going outside.",
+                    "2025-01-20": "Patient regularly using preventative inhaler. Reduced need for rescue medication.",
+                    "2025-02-18": "Lung function tests showing improvement. Patient following medication schedule diligently.",
+                    "2025-03-15": "No nocturnal symptoms reported this month. Continuing to avoid environmental triggers.",
+                    "2025-04-04": "Patient experienced mild wheezing after outdoor activity. Used rescue inhaler effectively."
+                },
+                "doctor": "Dr. Naveen",
+                "lastVisit": "2025-02-18",
+                "medicalHistory": "Asthma",
+                "name": "Nikhil",
+                "pastPrescriptions": {
+                    "2023-09-29": "Ciclesonide Inhaler, Bilastine 20mg",
+                    "2023-12-07": "Salmeterol Inhaler, Prednisone 5mg",
+                    "2024-02-12": "Ipratropium Bromide, Theophylline 200mg",
+                    "2024-04-25": "Budesonide-Formoterol Inhaler, Fexofenadine 180mg",
+                    "2024-06-19": "Tiotropium Bromide, Montelukast 10mg",
+                    "2024-08-03": "Formoterol Inhaler, Doxofylline 400mg",
+                    "2024-10-15": "Fluticasone Inhaler, Levocetirizine 5mg",
+                    "2024-12-22": "Budesonide Inhaler, Cetirizine 10mg",
+                    "2025-03-01": "Salbutamol Inhaler, Montelukast 10mg",
+                    "2025-04-04": "Formoterol Inhaler, Doxofylline 400mg",
+                    "2025-04-29": "Salbutamol Inhaler, Montelukast 10mg",
+                    "2025-06-01": "Ciclesonide Inhaler, Bilastine 20mg"
+                }
+            },
+            "kavi": {
+                "age": 20,
+                "caregiverMonitoring": {
+                    "2024-10-10": "Blood glucose levels fluctuating. Patient inconsistent with medication timing.",
+                    "2024-10-30": "Improved medication adherence. BP readings averaging 135/85.",
+                    "2024-11-25": "Patient following lower sodium diet. Glucose readings more stable.",
+                    "2024-12-18": "Regular walking program initiated. Monitoring BP and glucose twice daily.",
+                    "2025-01-05": "Patient experiencing occasional dizziness. BP readings slightly elevated in mornings.",
+                    "2025-02-10": "Dietary compliance improving. Blood glucose readings within target range.",
+                    "2025-03-20": "Exercise routine maintained 4x weekly. BP averaging 128/80. Good medication adherence.",
+                    "2025-04-05": "Dietary compliance improving. Blood glucose readings within target range."
+                },
+                "doctor": "Dr. Naveen",
+                "lastVisit": "2025-03-20",
+                "medicalHistory": "Diabetes, Hypertension",
+                "name": "Kavi",
+                "pastPrescriptions": {
+                    "2023-12-17": "Canagliflozin 100mg, Carvedilol 6.25mg",
+                    "2024-02-08": "Vildagliptin 50mg, Cilnidipine 10mg",
+                    "2024-04-12": "Pioglitazone 15mg, Nebivolol 5mg",
+                    "2024-06-30": "Empagliflozin 10mg, Telmisartan 40mg",
+                    "2024-08-14": "Sitagliptin 100mg, Hydrochlorothiazide 12.5mg",
+                    "2024-10-22": "Glimepiride 2mg, Losartan 50mg",
+                    "2024-12-05": "Lisinopril 10mg, Metformin 850mg",
+                    "2025-01-10": "Gliclazide 80mg, Aspirin 75mg",
+                    "2025-02-15": "Metformin 500mg, Amlodipine 5mg",
+                    "2025-04-04": "Metformin 500mg, Amlodipine 5mg",
+                    "2025-04-05": "Lisinopril 10mg, Metformin 850mg",
+                    "2025-04-29": "Canagliflozin 100mg, Carvedilol 6.25mg"
+                }
+            },
+            "vijay": {
+                "name": "Vijay",
+                "age": 20,
+                "medicalHistory": "Heart Disease",
+                "doctor": "Dr. Naveen",
+                "lastVisit": "2025-03-10",
+                "pastPrescriptions": {
+                    "2025-02-28": "Atorvastatin 20mg, Clopidogrel 75mg",
+                    "2025-01-15": "Ramipril 5mg, Bisoprolol 2.5mg",
+                    "2024-11-30": "Rosuvastatin 10mg, Aspirin 81mg",
+                    "2024-10-05": "Ezetimibe 10mg, Metoprolol 25mg",
+                    "2024-08-22": "Simvastatin 40mg, Isosorbide Mononitrate 20mg",
+                    "2024-06-17": "Enalapril 10mg, Atorvastatin 40mg",
+                    "2024-04-30": "Perindopril 8mg, Trimetazidine 35mg",
+                    "2024-03-03": "Valsartan 80mg, Ranolazine 500mg",
+                    "2023-12-28": "Lisinopril 20mg, Ivabradine 5mg",
+                    "2023-10-14": "Carvedilol 12.5mg, Nicorandil 10mg"
+                },
+                "caregiverMonitoring": {
+                    "2024-09-20": "Patient reports occasional chest discomfort after climbing stairs. Resting appropriately.",
+                    "2024-10-15": "Medication compliance excellent. Heart rate stable, averaging 65-70 bpm.",
+                    "2024-11-05": "Following low-cholesterol diet. No episodes of angina this month.",
+                    "2024-12-12": "Patient monitoring weight daily. Limiting sodium intake as recommended.",
+                    "2025-01-15": "Cardiac rehabilitation exercises performed regularly. Good energy levels reported.",
+                    "2025-02-10": "Mild ankle swelling noted in evenings. Elevating feet as recommended.",
+                    "2025-03-10": "No cardiovascular symptoms during moderate exercise. Taking medications consistently."
+                }
+            },
+            "chandu": {
+                "age": 20,
+                "caregiverMonitoring": {
+                    "2024-10-05": "Patient experienced 3 moderate migraines this month. Identified bright lights as trigger.",
+                    "2024-11-12": "Following regular sleep schedule. Using migraine diary consistently.",
+                    "2024-12-08": "Reduced caffeine intake. Reports decreased migraine frequency (1 episode this month).",
+                    "2025-01-15": "Patient using dark room for symptom management. Taking preventative medication regularly.",
+                    "2025-02-20": "Stress management techniques helping reduce frequency. Using sunglasses outdoors.",
+                    "2025-03-25": "Two mild migraines this month, managed with medication. Maintaining hydration levels."
+                },
+                "doctor": "Dr. Naveen",
+                "lastVisit": "2025-03-25",
+                "medicalHistory": "Migraines",
+                "name": "Chandu",
+                "pastPrescriptions": {
+                    "2023-09-18": "Botulinum Toxin Injection, Gabapentin 300mg",
+                    "2023-12-01": "Metoprolol 50mg, Diclofenac 50mg",
+                    "2024-02-14": "Candesartan 8mg, Frovatriptan 2.5mg",
+                    "2024-04-09": "Flunarizine 10mg, Almotriptan 12.5mg",
+                    "2024-06-22": "Valproate 500mg, Eletriptan 40mg",
+                    "2024-08-05": "Amitriptyline 10mg, Zolmitriptan 2.5mg",
+                    "2024-10-18": "Topiramate 25mg, Ibuprofen 400mg",
+                    "2024-12-30": "Propranolol 40mg, Rizatriptan 10mg",
+                    "2025-03-20": "Sumatriptan 50mg, Naproxen 500mg",
+                    "2025-04-28": "Metoprolol 50mg, Diclofenac 50mg"
+                }
+            }
+        }
+    },
+    "nikhil": {
+        "age": 20,
+        "caregiverMonitoring": {
+            "2024-09-12": "Patient experienced mild wheezing after outdoor activity. Used rescue inhaler effectively.",
+            "2024-10-25": "Breathing improved with regular use of controller medication. Avoiding known triggers.",
+            "2024-11-30": "No asthma attacks this month. Patient maintaining good inhaler technique.",
+            "2024-12-28": "Minor breathing difficulty during cold weather. Advised on proper layering when going outside.",
+            "2025-01-20": "Patient regularly using preventative inhaler. Reduced need for rescue medication.",
+            "2025-02-18": "Lung function tests showing improvement. Patient following medication schedule diligently.",
+            "2025-03-15": "No nocturnal symptoms reported this month. Continuing to avoid environmental triggers.",
+            "2025-04-04": "Patient experienced mild wheezing after outdoor activity. Used rescue inhaler effectively."
+        },
+        "doctor": "Dr. Naveen",
+        "lastVisit": "2025-02-18",
+        "medicalHistory": "Asthma",
+        "name": "Nikhil",
+        "pastPrescriptions": {
+            "2023-09-29": "Ciclesonide Inhaler, Bilastine 20mg",
+            "2023-12-07": "Salmeterol Inhaler, Prednisone 5mg",
+            "2024-02-12": "Ipratropium Bromide, Theophylline 200mg",
+            "2024-04-25": "Budesonide-Formoterol Inhaler, Fexofenadine 180mg",
+            "2024-06-19": "Tiotropium Bromide, Montelukast 10mg",
+            "2024-08-03": "Formoterol Inhaler, Doxofylline 400mg",
+            "2024-10-15": "Fluticasone Inhaler, Levocetirizine 5mg",
+            "2024-12-22": "Budesonide Inhaler, Cetirizine 10mg",
+            "2025-03-01": "Salbutamol Inhaler, Montelukast 10mg",
+            "2025-04-04": "Formoterol Inhaler, Doxofylline 400mg",
+            "2025-04-29": "Salbutamol Inhaler, Montelukast 10mg",
+            "2025-06-01": "Ciclesonide Inhaler, Bilastine 20mg"
+        }
+    },
+    "kavi": {
+        "age": 20,
+        "caregiverMonitoring": {
+            "2024-10-10": "Blood glucose levels fluctuating. Patient inconsistent with medication timing.",
+            "2024-10-30": "Improved medication adherence. BP readings averaging 135/85.",
+            "2024-11-25": "Patient following lower sodium diet. Glucose readings more stable.",
+            "2024-12-18": "Regular walking program initiated. Monitoring BP and glucose twice daily.",
+            "2025-01-05": "Patient experiencing occasional dizziness. BP readings slightly elevated in mornings.",
+            "2025-02-10": "Dietary compliance improving. Blood glucose readings within target range.",
+            "2025-03-20": "Exercise routine maintained 4x weekly. BP averaging 128/80. Good medication adherence.",
+            "2025-04-05": "Dietary compliance improving. Blood glucose readings within target range."
+        },
+        "doctor": "Dr. Naveen",
+        "lastVisit": "2025-03-20",
+        "medicalHistory": "Diabetes, Hypertension",
+        "name": "Kavi",
+        "pastPrescriptions": {
+            "2023-12-17": "Canagliflozin 100mg, Carvedilol 6.25mg",
+            "2024-02-08": "Vildagliptin 50mg, Cilnidipine 10mg",
+            "2024-04-12": "Pioglitazone 15mg, Nebivolol 5mg",
+            "2024-06-30": "Empagliflozin 10mg, Telmisartan 40mg",
+            "2024-08-14": "Sitagliptin 100mg, Hydrochlorothiazide 12.5mg",
+            "2024-10-22": "Glimepiride 2mg, Losartan 50mg",
+            "2024-12-05": "Lisinopril 10mg, Metformin 850mg",
+            "2025-01-10": "Gliclazide 80mg, Aspirin 75mg",
+            "2025-02-15": "Metformin 500mg, Amlodipine 5mg",
+            "2025-04-04": "Metformin 500mg, Amlodipine 5mg",
+            "2025-04-05": "Lisinopril 10mg, Metformin 850mg",
+            "2025-04-29": "Canagliflozin 100mg, Carvedilol 6.25mg"
+        }
+    },
+    "vijay": {
+        "name": "Vijay",
+        "age": 20,
+        "medicalHistory": "Heart Disease",
+        "doctor": "Dr. Mehta",
+        "lastVisit": "2025-03-10",
+        "pastPrescriptions": {
+            "2025-02-28": "Atorvastatin 20mg, Clopidogrel 75mg",
+            "2025-01-15": "Ramipril 5mg, Bisoprolol 2.5mg",
+            "2024-11-30": "Rosuvastatin 10mg, Aspirin 81mg",
+            "2024-10-05": "Ezetimibe 10mg, Metoprolol 25mg",
+            "2024-08-22": "Simvastatin 40mg, Isosorbide Mononitrate 20mg",
+            "2024-06-17": "Enalapril 10mg, Atorvastatin 40mg",
+            "2024-04-30": "Perindopril 8mg, Trimetazidine 35mg",
+            "2024-03-03": "Valsartan 80mg, Ranolazine 500mg",
+            "2023-12-28": "Lisinopril 20mg, Ivabradine 5mg",
+            "2023-10-14": "Carvedilol 12.5mg, Nicorandil 10mg"
+        },
+        "caregiverMonitoring": {
+            "2024-09-20": "Patient reports occasional chest discomfort after climbing stairs. Resting appropriately.",
+            "2024-10-15": "Medication compliance excellent. Heart rate stable, averaging 65-70 bpm.",
+            "2024-11-05": "Following low-cholesterol diet. No episodes of angina this month.",
+            "2024-12-12": "Patient monitoring weight daily. Limiting sodium intake as recommended.",
+            "2025-01-15": "Cardiac rehabilitation exercises performed regularly. Good energy levels reported.",
+            "2025-02-10": "Mild ankle swelling noted in evenings. Elevating feet as recommended.",
+            "2025-03-10": "No cardiovascular symptoms during moderate exercise. Taking medications consistently."
+        }
+    },
+    "chandu": {
+        "age": 20,
+        "caregiverMonitoring": {
+            "2024-10-05": "Patient experienced 3 moderate migraines this month. Identified bright lights as trigger.",
+            "2024-11-12": "Following regular sleep schedule. Using migraine diary consistently.",
+            "2024-12-08": "Reduced caffeine intake. Reports decreased migraine frequency (1 episode this month).",
+            "2025-01-15": "Patient using dark room for symptom management. Taking preventative medication regularly.",
+            "2025-02-20": "Stress management techniques helping reduce frequency. Using sunglasses outdoors.",
+            "2025-03-25": "Two mild migraines this month, managed with medication. Maintaining hydration levels."
+        },
+        "doctor": "Dr. Naveen",
+        "lastVisit": "2025-03-25",
+        "medicalHistory": "Migraines",
+        "name": "Chandu",
+        "pastPrescriptions": {
+            "2023-09-18": "Botulinum Toxin Injection, Gabapentin 300mg",
+            "2023-12-01": "Metoprolol 50mg, Diclofenac 50mg",
+            "2024-02-14": "Candesartan 8mg, Frovatriptan 2.5mg",
+            "2024-04-09": "Flunarizine 10mg, Almotriptan 12.5mg",
+            "2024-06-22": "Valproate 500mg, Eletriptan 40mg",
+            "2024-08-05": "Amitriptyline 10mg, Zolmitriptan 2.5mg",
+            "2024-10-18": "Topiramate 25mg, Ibuprofen 400mg",
+            "2024-12-30": "Propranolol 40mg, Rizatriptan 10mg",
+            "2025-03-20": "Sumatriptan 50mg, Naproxen 500mg",
+            "2025-04-28": "Metoprolol 50mg, Diclofenac 50mg"
+        }
+    }
+}
